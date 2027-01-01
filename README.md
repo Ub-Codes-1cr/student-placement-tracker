@@ -1,6 +1,16 @@
-# Student Placement Tracker
+# student-placement-tracker
 
-A Python OOP project for managing student placement profiles.
+Write a single paid-grade positioning line for `student-placement-tracker` that names the buyer, the exact outcome, and why the Python implementation beats a generic alternative; put it in the README hero and the Freebuff landing page above the fold.
+
+**Get started:** [Quickstart](docs/quickstart.md) | [Pricing](site/pricing.html) | [Live site](https://student-placement-tracker.pages.dev) | [Support](mailto:ubada.devops@gmail.com)
+
+| Plan | Price | What you get |
+|---|---|---|
+| Free (Core) | $0 | Core student-placement-tracker workflow, self-host/local use, community support |
+| Pro ($19/mo or $149/yr) | $19/mo or $149/yr | Exports, sync, premium templates, priority support (48h SLA) |
+| Team ($49/mo) | $49/mo | Shared setup, team seats, audit/export, onboarding |
+
+<!-- UB-KIT-2027 -->
 
 <!-- UB-MONEY-PLAN-2027 -->
 ## 25 Money-Making Improvements (2027)
